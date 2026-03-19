@@ -17,7 +17,7 @@
     "@ai-sdk/openai": "^3.0.1",
     "@ai-sdk/react": "^3.0.3",
     "@clerk/nextjs": "^6.36.5",
-    "@dicebear/collection": "^9.2.4",
+    "@dicebear/collection": "^9.4.1",
     "@dicebear/core": "^9.2.4",
     "@hookform/resolvers": "^5.2.2",
     "@neondatabase/serverless": "^0.10.0",
